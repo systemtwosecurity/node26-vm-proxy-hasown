@@ -1,5 +1,7 @@
 # Node v26.3.0 regression: vm + Proxy sandbox → membership checks lie
 
+**Upstream issue: [nodejs/node#63739](https://github.com/nodejs/node/issues/63739)**
+
 When the object passed to `vm.createContext()` is a **Proxy**, properties of the
 contextified global are readable, listed by `getOwnPropertyNames`, and have a
 full own-property descriptor — yet `in`, `Object.prototype.hasOwnProperty`,
