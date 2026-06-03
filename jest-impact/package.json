@@ -1,0 +1,11 @@
+{
+  "name": "node26-vm-proxy-hasown-jest-impact",
+  "private": true,
+  "description": "Demonstrates that the Node 26.3.0 vm/Proxy regression breaks Jest fake timers",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "30.4.2"
+  }
+}
